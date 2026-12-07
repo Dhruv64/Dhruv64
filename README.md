@@ -1,9 +1,6 @@
 # Hi there, I'm Dhruv Parmar 👋
 
-**Full Stack Software Engineer | Cloud Enthusiast | Open Source Contributor**
 
-🎓 MS in Software Engineering Systems @ Northeastern University  
-🌱 Passionate about Web Development, Cloud and DevOps  
 📍 Boston, MA
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ddhruv64/)
