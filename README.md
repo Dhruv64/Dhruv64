@@ -14,11 +14,7 @@
 const dhruv = {
     location: "Boston, MA",
     education: "Northeastern University",
-    interests: ["Full-Stack Development", "Cloud Architecture", "Microservices", "DevOps"],
-    currentlyLearning: ["Kubernetes", "System Design"],
-    lookingFor: "Full Stack Software Engineer opportunities",
-    funFact: "I debug in production... responsibly 😅"
-};
+    };
 ```
 
 - 🔭 Building AI-powered SaaS platforms with Next.js & microservices
@@ -70,15 +66,6 @@ const dhruv = {
 
 ---
 
-## 💼 Experience Highlights
-
-**🚀 Full Stack Developer Co-op @ EcoFire Inc.**  
-*Jan 2025 - April 2025*
-- Built **Prioriwise**, an AI-powered SaaS platform with multi-tenant architecture
-- Architected event-driven microservices serving 200+ organizations
-- Integrated ChatGPT-4O API with intelligent caching, reducing costs by 60%
-
----
 
 ## 🔥 Featured Projects
 
@@ -109,13 +96,6 @@ const dhruv = {
 ---
 
 ## 🤝 Let's Connect!
-
-I'm actively seeking **Full Stack Software Engineer** opportunities where I can leverage my experience in microservices, cloud architecture, and building scalable systems. Open to roles in:
-
-- Full-Stack Development
-- Cloud Engineering (AWS)
-- DevOps Engineering
-- Backend Engineering
 
 **📧 Email:** parmar.dhru@northeastern.edu  
 **💼 LinkedIn:** [linkedin.com/in/ddhruv64](https://linkedin.com/in/ddhruv64/)  
